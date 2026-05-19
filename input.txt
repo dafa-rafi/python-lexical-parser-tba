@@ -1,0 +1,8 @@
+﻿if p > q: pass
+if q > p: pass
+if True: pass
+if False : pass
+if False > p: pass
+if p == s: pass
+if pass: pass
+
